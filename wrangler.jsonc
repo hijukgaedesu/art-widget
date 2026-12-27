@@ -1,0 +1,7 @@
+{
+  "name": "art-widget",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "keep_vars": true,
+  "kv_namespaces": [{ "binding": "SETTINGS" }]
+}
